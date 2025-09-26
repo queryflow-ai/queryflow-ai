@@ -1,16 +1,23 @@
-## Hi there 👋
+# QueryFlow-AI 🚀
 
-<!--
-**queryflow-ai/queryflow-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**QueryFlow-AI** adalah platform **SaaS Retrieval-Augmented Generation (RAG)** yang dirancang untuk membantu bisnis dan developer mendapatkan **jawaban cerdas, cepat, dan kontekstual** dari data mereka.  
 
-Here are some ideas to get you started:
+Dengan QueryFlow, Anda dapat menghubungkan berbagai sumber data, melakukan pencarian semantik berbasis vektor, dan menghasilkan respons AI yang lebih akurat melalui integrasi RAG.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## ✨ Fitur Utama
+- 🔍 **Smart Retrieval** – pencarian dokumen berbasis vektor dengan relevansi tinggi.  
+- 🤖 **AI Augmentation** – hasil query diperkaya dengan model bahasa terbaru.  
+- ⚡ **Scalable API** – siap digunakan untuk aplikasi kecil hingga enterprise.  
+- 🌐 **Multi-source Support** – bisa menyambungkan knowledge base internal maupun publik.  
+
+## 📖 Dokumentasi
+
+Untuk dokumentasi lengkap, silakan cek di docs.queryflow.ai
+ (coming soon).
+
+ ## 📧 Kontak
+
+Tim QueryFlow
+- ✉️ queryflow.ai@gmail.com
